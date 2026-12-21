@@ -9,7 +9,7 @@ dependencies = ["salt"]
 
 [dependency-groups]
 test = [
-  "pylint~=4.1.3", #
+  "pylint~=4.2.1", #
   "pytest~=9.2.0",
 ]
 lint = [
